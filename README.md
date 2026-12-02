@@ -4,11 +4,15 @@
 
 追走で脚をため、進路を選び、全力で仕掛ける。競輪ならではの位置取りとスタミナ管理を、選手育成につなぐ3Dレースゲームです。
 
+| 見る・遊ぶ | 内容 |
+| --- | --- |
+| **[90秒の紹介動画](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/download/v0.1.88/KEIRIN-LEGENDS-v0.1.88-Presentation-90s-720p60.mp4)** | 追走、追い抜き、育成、キャラクター作成を60fpsの実ゲーム映像で紹介 |
+| **[Windows試遊版をダウンロード](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/download/v0.1.88/KEIRIN-LEGENDS-v0.1.88-Unity-Windows.zip)** | 開発版 v0.1.88。ZIPを展開し、`KEIRIN-LEGENDS.exe` を起動 |
+| [遊び方](PLAYING.md) · [Web紹介ページ](https://tytanaka.github.io/KEIRIN-LEGENDS-Showcase/) | 操作とゲームの流れ |
+
 [![KEIRIN LEGENDS 実ゲーム映像](assets/cover.jpg)](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/download/v0.1.88/KEIRIN-LEGENDS-v0.1.88-Presentation-90s-720p60.mp4)
 
-[▶ 90秒の紹介動画を見る・ダウンロード（60fps）](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/download/v0.1.88/KEIRIN-LEGENDS-v0.1.88-Presentation-90s-720p60.mp4)　｜　[Windows開発版をダウンロード](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/tag/v0.1.88)　｜　[遊び方](PLAYING.md)
-
-> **開発中のWindows試遊版 v0.1.88。** このリポジトリでは紹介資料と配布版を公開しています。ゲームのソースコードは非公開です。Android実機評価・常設オンライン運営・公開ランク戦は未完了です。
+> **Windows向け開発版 v0.1.88を公開中。** Android実機評価・常設オンライン運営・公開ランク戦は開発中です。ゲームのソースコードは非公開です。
 
 ## このゲームの面白さ
 
@@ -59,7 +63,7 @@ Windows版に対戦用メニューはありますが、公開の常設対戦サ�
 
 企業向けに、追走から抜く場面・育成・キャラクリ・通信技術を**90秒**で紹介する動画を用意しました。ナレーション・説明字幕なしで、口頭説明にも使えます。[3分30秒の詳細版](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/download/v0.1.88/KEIRIN-LEGENDS-v0.1.88-Presentation-720p60.mp4)も残しています。
 
-**[最新版の配布ページ](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/tag/v0.1.88)**
+**[v0.1.88の配布ファイル一覧](https://github.com/TYTanaka/KEIRIN-LEGENDS-Showcase/releases/tag/v0.1.88)**
 
 - `KEIRIN-LEGENDS-v0.1.88-Unity-Windows.zip`：Windows 64bit開発版。ZIP全体を展開し、`KEIRIN-LEGENDS.exe`を起動。Unityのインストールは不要です。
 - `KEIRIN-LEGENDS-v0.1.88-Presentation-90s-720p60.mp4`：90秒の企業向け紹介・BGM付き。
